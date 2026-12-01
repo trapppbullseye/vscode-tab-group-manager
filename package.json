@@ -1,0 +1,13 @@
+{
+  "name": "vscode-tab-group-manager",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc -p .",
+    "watch": "tsc -p . --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "vscode": "^1.82.0"
+  }
+}
